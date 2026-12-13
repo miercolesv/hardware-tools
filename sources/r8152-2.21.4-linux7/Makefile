@@ -1,0 +1,11 @@
+# SPDX-License-Identifier: GPL-2.0-only
+ifneq ($(KERNELRELEASE),)
+obj-m := r8152.o
+else
+KDIR ?= /lib/modules/$(shell uname -r)/build
+.PHONY: modules clean
+modules:
+	$(MAKE) -C "$(KDIR)" M="$(CURDIR)" modules
+clean:
+	$(MAKE) -C "$(KDIR)" M="$(CURDIR)" clean
+endif

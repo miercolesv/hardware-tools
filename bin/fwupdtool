@@ -1,0 +1,9 @@
+#!/usr/bin/env bash
+set -eu
+root=$(cd -- "$(dirname -- "$0")/.." && pwd)
+tmp=$(mktemp -d)
+trap 'rm -rf -- "$tmp"' EXIT
+dpkg-deb -x "$root/packages/fwupd_2.0.19_amd64.deb" "$tmp"
+lib="$tmp/usr/lib/x86_64-linux-gnu"
+export LD_LIBRARY_PATH="$lib:$lib/fwupd-2.0.19${LD_LIBRARY_PATH:+:$LD_LIBRARY_PATH}"
+"$tmp/usr/bin/fwupdtool" "$@"

@@ -1,0 +1,10 @@
+Package: diagnoseme
+Version: 1.0.1792746882
+Maintainer: DiagnoseMe Team
+Architecture: amd64
+Depends: docker.io, docker-compose, dkms, build-essential, linux-headers-amd64, libcurl4, libxmlb2, libjcat1, ethtool, usbutils
+Description: Diagnose Me hardware verification tool
+Filename: pool/diagnoseme-deb/diagnoseme_1.0.1792746882_amd64_957ecb57a01027d4129d1285332be08f.deb
+MD5sum: 957ecb57a01027d4129d1285332be08f
+SHA256: 2dc2581f5d0cc11de859d28e24a2023a111d4234c0d2be8083408b0d871a9d43
+Size: 507644

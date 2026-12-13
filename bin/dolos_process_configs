@@ -1,0 +1,9 @@
+#!/usr/bin/env bash
+set -eu
+root=$(cd -- "$(dirname -- "$0")/.." && pwd)
+app="$root/.venv/bin/$(basename -- "$0")"
+if [ ! -x "$app" ]; then
+    echo "Run bash setup-dolos.sh from the extracted folder first." >&2
+    exit 1
+fi
+exec "$app" "$@"
