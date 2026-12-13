@@ -1,0 +1,12 @@
+# Local Python setup and build products
+.venv/
+__pycache__/
+*.pyc
+*.ko
+*.o
+*.mod
+*.mod.c
+*.cmd
+Module.symvers
+modules.order
+/build/
